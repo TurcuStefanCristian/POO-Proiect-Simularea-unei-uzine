@@ -18,6 +18,9 @@
     <ClCompile Include="POO Proiect-Simularea unei uzine.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="LocomotiveElectrice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Locomotive.h">
