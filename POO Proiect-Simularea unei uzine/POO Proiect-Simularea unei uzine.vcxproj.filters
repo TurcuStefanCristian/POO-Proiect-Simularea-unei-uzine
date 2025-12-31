@@ -21,6 +21,18 @@
     <ClCompile Include="LocomotiveElectrice.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="LocomotiveDiesel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Factory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Simulation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Locomotive.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Locomotive.h">

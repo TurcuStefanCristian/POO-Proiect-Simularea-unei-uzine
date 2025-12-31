@@ -127,8 +127,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Factory.cpp" />
+    <ClCompile Include="Locomotive.cpp" />
+    <ClCompile Include="LocomotiveDiesel.cpp" />
     <ClCompile Include="LocomotiveElectrice.cpp" />
     <ClCompile Include="POO Proiect-Simularea unei uzine.cpp" />
+    <ClCompile Include="Simulation.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Factory.h" />
